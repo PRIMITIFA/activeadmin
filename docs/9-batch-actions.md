@@ -200,6 +200,7 @@ ActiveAdmin.register Post do
     resource_selection_cell post
     h2 auto_link post
   end
+end
 ```
 
 ### Note on implementation
